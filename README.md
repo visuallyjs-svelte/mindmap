@@ -1,9 +1,9 @@
-# Mindmap Builder - VisuallyJs React
+# Mindmap in Svelte
 
-A mindmap is a radial diagram used to visually organize information, typically starting with a single central concept and branching out into related ideas, tasks, or words. It is an effective tool for brainstorming, note-taking, and creative problem-solving, allowing users to map out thoughts in a non-linear, intuitive way.
+Build a branching map and exchange it as Mermaid text.
 
-https://visuallyjs.com/demonstrations/mindmap
+Run `npm install` and `npm run dev` in this directory. Open the address printed by Vite. Run `npm run build` for a production build and `npm run preview` to serve it locally.
 
-## Screenshot
+Open Import / Export Mermaid to export the tree and load it again.
 
-![Mindmap Screenshot](https://static.visuallyjs.com/img/app-card/mindmap-2400.png)
+See the [implementation guide](ABOUT.md) for the data model, source files and extension points.
