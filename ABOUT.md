@@ -8,6 +8,8 @@ ready: true
 
 Build interactive mind maps with a central topic, hierarchical branches on either side, automatic layout, editable topic labels and notes, undo/redo and Mermaid import/export.
 
+> **For coding agents.** This guide explains how the starter works and where to make changes. If you already have it running, jump to [Architecture](#architecture).
+
 ## Architecture
 
 The file format is a nested tree. [parser.js](src/parser.js) translates it into a model of nodes and edges. The editor records direction on each new branch so the layout can distinguish the two sides of the central topic.
